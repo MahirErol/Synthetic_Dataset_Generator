@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Proje çıktıları
+output/
+results/plots/
+*.pth
+*_checkpoint.pth
+*_best.pth
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
